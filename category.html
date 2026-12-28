@@ -3,452 +3,411 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title></title>
-	<link rel="stylesheet" type="text/css" href="all.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<title>TERANOVA | Furniture & Living</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+/* .product-card {
+    position: relative;
+    width: 300px;
+}
+
+.product-card img {
+    width: 100%;
+    transition: 0.5s;
+}
+
+.product-card .hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+}
+
+.product-card:hover .hover {
+    opacity: 1;
+
+}
+
+.product-card:hover .normal {
+    opacity: 0;
+}*/
+    </style>
 </head>
-	<header>
-		<a href="index.html" class="logo"><h2 class="logo">Dahlya's <span>Book Collection</span><i class="fa-brands fa-leanpub"></i></h2></a>
-		<div class="navbar">
-			<a href="index.html" class="active">Home</a>&ensp;|
-			<a href="category.html">Category</a>&ensp;|
-			<a href="author.html">Author</a>&ensp;|
-			<a href="about.html">About us</a>&ensp;|
-			<a href="contact.html">Contact</a>&ensp;|
-			<a href="FAQ.html">FAQ</a>
-		</div>
-	</header>
+<body id="home-top">
+	<!-- Header -->
+<header class="home-header">
+	<div class="home-logo">
+		<h1>TERANOVA</h1>
+		<p>FURNITURE & LIVING</p>	
+	</div>
+		<div class="home-search">
+		<input type="text" name="search" placeholder="Find your perfect furniture.... ">
+		<button type="submit">Search</button>
+	</div>
+	<div class="home-tools">
+			<a href="login.html">Sign in</a>
+			<a href="cart.html">🛒 Cart</a>
+	</div>
+</header>
 
-<body>
-
-
-
-
-<section class="category-introduction">
-    <h1>Explore Books by Categories</h1>
-
-    <p>
-        Not sure what to read next? Start by exploring
-        different book categories and find the genre
-        that matches your interests.
-    </p>
-
-    <p>
-        Whether you enjoy romance, thrilling mysteries,
-        imaginative fiction or personal development,
-        discover a collection that suits your reading taste.
-    </p>
-</section>
-
-
-
-<div class="category-page-links">
+<!-- Navigation Bar -->
+<nav class="navbar">
     <a href="index.html">Home</a>
-    <span>›</span>
-    <span class="category-current-page">Categories</span>
-</div>
-<br>
+    <a href="category.html">Category</a>
+    <a href="product detail.html">Product Detail</a>
+    <a href="promotion.html">promotion</a>
+    <a href="news & events.html">News & Events</a>
+    <a href="about.html">About us</a>
+    <a href="contact.html">Contact us</a>
+    <a href="service & tip.html">Service & Tips</a>
+</nav>
 
-<div class="category">
 
-<h2 class="category-title">✦ Fiction Books</h2>
 
-<div class="book-container">
 
-    <div class="book-card">
-        <img src="imgs/Harry Potter.jpg">
+    <!-- Product Categories -->
+    <section class="product-categories">
 
-        <hr>
+        <h2>Shop By Category</h2>
 
-        <h3>Harry Potter</h3>
-        <p>Author: J.K. Rowling</p>
-        <p class="book-price">27,300 MMK</p>
-        <p class="in-stock">● In Stock</p>
-        <a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
+        <a href="#living-room">Living Room</a>
+        <a href="#bedroom">Bedroom</a>
+        <a href="#dining-room">Dining Room</a>
+        <a href="#office">Office</a>
+        <a href="#outdoor">Outdoor</a>
 
+    </section>
 
-    <div class="book-card">
-        <img src="imgs/The Little Prince.jpg">
 
-        <hr>
+    <!-- Living Room -->
+    <section class="product-list" id="living-room">
 
-        <h3>The Little Prince</h3>
-        <p>Author: Antoine de Saint-Exupéry</p>
-        <p class="book-price">27,300 MMK</p>
-        <p class="in-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
+        <h2>Living Room Furniture</h2>
 
-
-    <div class="book-card">
-        <img src="imgs/The Hobbit.jpg">
-
-        <hr>
-
-        <h3>The Hobbit</h3>
-        <p>Author: J.R.R. Tolkien</p>
-        <p class="book-price">27,100 MMK</p>
-        <p class="in-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-
-    <div class="book-card">
-        <img src="imgs/The Alchemist.jpg">
-
-        <hr>
-
-        <h3>The Alchemist</h3>
-        <p>Author: Paulo Coelho</p>
-        <p class="book-price">35,700 MMK</p>
-        <p class="in-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-</div>
-
-<h2 class="category-title">✦ Romance ♡</h2>
-
-<div class="book-container">
-
-    <div class="book-card">
-        <img src="imgs/Price and Prejudice.jpg">
-        <hr>
-        <h3>Pride and Prejudice</h3>
-        <p>Author: Jane Austen</p>
-        <p class="book-price">21,000 MMK</p>
-        <p class="out-stock">● Out of Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-    <div class="book-card">
-        <img src="imgs/Me Before You.jpg">
-        <hr>
-        <h3>Me Before You</h3>
-        <p>Author: Jojo Moyes</p>
-        <p class="book-price">35,700 MMK</p>
-        <p class="in-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-    <div class="book-card">
-        <img src="imgs/The Notebook.jpg">
-        <hr>
-        <h3>The Notebook</h3>
-        <p>Author: Nicholas Sparks</p>
-        <p class="book-price">35,700 MMK</p>
-        <p class="in-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-    <div class="book-card">
-        <img src="imgs/It Ends with Us.jpg">
-        <hr>
-        <h3>It Ends with Us</h3>
-        <p>Author: Colleen Hoover</p>
-        <p class="book-price">37,800 MMK</p>
-        <p class="in-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-</div>
-
-
-
-<h2 class="category-title">✦ Mystery & Thriller🕵🕷</h2>
-
-<div class="book-container">
-
-    <div class="book-card">
-        <img src="imgs/Sherlock Holmes.jpg">
-        <hr>
-        <h3>Sherlock Homes</h3>
-        <p>Arthur Conan Doyle</p>
-        <p class="book-price">28,000 MMK</p>
-        <p class="out-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-    <div class="book-card">
-        <img src="imgs/Gone Girl.jpg">
-        <hr>
-        <h3>Gone Girl</h3>
-        <p>Gillian Flynn</p>
-        <p class="book-price">35,700 MMK</p>
-        <p class="in-stock">● Out of Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-    <div class="book-card">
-        <img src="imgs/The Girl on the Train.jpg">
-        <hr>
-        <h3>The Girl on the Train</h3>
-        <p>Paula Hawkins</p>
-        <p class="book-price">35,700 MMK</p>
-        <p class="in-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-    <div class="book-card">
-        <img src="imgs/And Then There Were None.jpg">
-        <hr>
-        <h3>And Then There Were None</h3>
-        <p>Agatha Christie</p>
-        <p class="book-price">23,100 MMK</p>
-        <p class="in-stock">● Out of Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-</div>
-
-
-<h2 class="category-title">✦ Self-Help & Personal Development🌱</h2>
-
-<div class="book-container">
-
-    <div class="book-card">
-        <img src="imgs/Atomic Habits.jpg">
-        <hr>
-        <h3>Atomic Habits</h3>
-        <p>James Clear</p>
-        <p class="book-price">56,700 MMK</p>
-        <p class="out-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-    <div class="book-card">
-        <img src="imgs/The Power of Now.jpg">
-        <hr>
-        <h3>The Power of Now</h3>
-        <p>Echkhart Tolle</p>
-        <p class="book-price">21,000 MMK</p>
-        <p class="in-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-    <div class="book-card">
-        <img src="imgs/Think and Grow Rich.jpg">
-        <hr>
-        <h3>Think and Grow Rich</h3>
-        <p>Napoleon Hill</p>
-        <p class="book-price">21,000 MMK</p>
-        <p class="in-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-    <div class="book-card">
-        <img src="imgs/The 7 Habits of Highly Effective People.jpg">
-        <hr>
-        <h3>The 7 Habits of Highly Effective People</h3>
-        <p>Stephen R.Covey</p>
-        <p class="book-price">42,000 MMK</p>
-        <p class="in-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-</div>
-
-
-<h2 class="category-title">✦ Business & Finance <font color="gold" ><b>$</b></font></h2>
-
-<div class="book-container">
-
-    <div class="book-card">
-        <img src="imgs/Rich Dad Poor Dad.jpg">
-        <hr>
-        <h3>Rich Dad Poor Dad</h3>
-        <p>Robert Kiyosaki</p>
-        <p class="book-price">35,700 MMk</p>
-        <p class="out-stock">● Out of Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-    <div class="book-card">
-        <img src="imgs/The Psychology of Money.jpg">
-        <hr>
-        <h3>The Psychology of Money</h3>
-        <p>Morgan Housel</p>
-        <p class="book-price">42,000 MMK</p>
-        <p class="in-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-    
-    <div class="book-card">
-        <img src="imgs/Zero to One.jpg">
-        <hr>
-        <h3>Zero to One</h3>
-        <p>Peter Thiel</p>
-        <p class="book-price">35,700 MMK</p>
-        <p class="in-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-    <div class="book-card">
-        <img src="imgs/The Lean Startup.jpg">
-        <hr>
-        <h3>The Lean Startup</h3>
-        <p>Eric Ries</p>
-        <p class="book-price">39,900 MMK</p>
-        <p class="in-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-</div>
-
-<h2 class="category-title">✦ Education & Science🎓</h2>
-
-<div class="book-container">
-
-    <div class="book-card">
-        <img src="imgs/English Grammar in Use.jpg">
-        <hr>
-        <h3>English Grammar in Use</h3>
-        <p>Raymond Murphy</p>
-        <p class="book-price">51,400 MMk</p>
-        <p class="out-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-    <div class="book-card">
-        <img src="imgs/A Brief History of Time.jpg">
-        <hr>
-        <h3>A Brief History of Time</h3>
-        <p>Stephen Hawking</p>
-        <p class="book-price">37,800 MMK</p>
-        <p class="in-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-   
-
-    <div class="book-card">
-        <img src="imgs/Clean Code.jpg">
-        <hr>
-        <h3>Clean Code</h3>
-        <p>Robert C.Martin</p>
-        <p class="book-price">105,000 MMK</p>
-        <p class="in-stock">● Out of Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-
-    <div class="book-card">
-        <img src="imgs/The Selfish Gene.jpg">
-        <hr>
-        <h3>The Selfish Gene</h3>
-        <p>Richard Dawkins</p>
-        <p class="book-price">37,800 MMK</p>
-        <p class="in-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
- 
-
-</div>
-<h2 class="category-title">✦ Children's Books🧚</h2>
-
-<div class="book-container">
-
-    <div class="book-card">
-        <img src="imgs/Matilda.jpg">
-        <hr>
-        <h3>Maltida</h3>
-        <p>Roald Dahl</p>
-        <p class="book-price">20,000 MMK</p>
-        <p class="out-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-
-
-    <div class="book-card">
-        <img src="imgs/The Very Hungry Caterpillar.jpg">
-        <hr>
-        <h3>The Very Hungry Caterpillar</h3>
-        <p>Eric Carle</p>
-        <p class="book-price">27,300 MMK</p>
-        <p class="in-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
- 
-
-    <div class="book-card">
-        <img src="imgs/Charlotte's Web.jpg">
-        <hr>
-        <h3>Charlotte's Web</h3>
-        <p>E.B. White</p>
-        <p class="book-price">19,000 MMK</p>
-        <p class="in-stock">● In Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-   
-
-    <div class="book-card">
-        <img src="imgs/Alice's Adventures in Wonderland.jpg">
-        <hr>
-        <h3>Alice's Adventures in Wonderland</h3>
-        <p>Lewis Carroll</p>
-        <p class="book-price">21,000 MMK</p>
-        <p class="in-stock">● Out of Stock</p><a href="contact.html" class="bw-shop-button-category">
-        Shop Now🛒
-        </a>
-    </div>
-   
-
-</div>
-</div>
-
-
-<!-- Footer -->
-<footer>
-    <div class="footerContainer">
-        <div class="socialIcons">
-            <a href="#"><i class="fa-brands fa-facebook"></i></a>
-            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
-            <a href="#"><i class="fa-brands fa-telegram"></i></a>
-            <a href="#"><i class="fa-brands fa-viber"></i></a>
+        <div class="product-card">
+            <img src="images/TV Stand.jpg" alt="TV Stand" class="normal">
+            <!-- <img src="images/.png" class="hover"> -->
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.5</p>
+            <h3>Media Console</h3>
+            <p>1,250,000 MMK</p>
+            <a href="#living-room">View Details</a>
         </div>
-    </div>
-    <div class="footerNav">
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="category.html">Catrgory</a></li>
-            <li><a href="author.html">Author</a></li>
-            <li><a href="about.html">About us</a></li>
-            <li><a href="contact.html">Contact us</a></li>
-            <li><a href="FAQ.html">FAQ</a></li>
-        </ul>
-    </div><br>
-    <div class="footerBottom">
-        <p>Copyright &copy;2026; Designed by <span class="designer">Dahlya's <span class="designer-sub">Book Collection</span><i class="fa-brands fa-leanpub"></i></p>
-    </div>
-</footer>
+
+        <div class="product-card">
+            <img src="images/Coffee Table.jpg" alt="Coffee Table">
+            <!-- <img src="images/.png" class="hover"> -->
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.6</p>
+            <h3>Minimal Coffee Table</h3>
+            <p>650,000 MMK</p>
+            <a href="#living-room">View Details</a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Classic Armchair.jpg" alt="Armchair">
+            <!-- <img src="images/.png" class="hover"> -->
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.4</p>
+            <h3>Classic Armchair</h3>
+            <p>550,000 MMK</p>
+            <a href="#living-room">View Details</a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Floor Lamp Stand.jpg" alt="lamp-stand">
+            <!-- <img src="images/.png" class="hover"> -->
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.5</p>
+            <h3>Modern Lamp Stand</h3>
+            <p>280,000 MMK</p>
+            <a href="#living-room">View Details</a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Light Luxury Carpet.jpg" alt="Carpet">
+            <!-- <img src="images/.png" class="hover"> -->
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.7</p>
+            <h3>Light Luxury Carpet</h3>
+            <p>450,000 MMK</p>
+            <a href="#living-room">View Details</a>
+        </div>
+
+
+    </section>
+
+
+
+
+    <!-- Bedroom -->
+    <section class="product-list" id="bedroom">
+
+        <h2>Bedroom Furniture</h2>
+
+        <div class="product-card">
+            <img src="images/Wooden Bed.jpg" class="normal">
+            <!-- <img src="images/Warm Beige Sofa Living Room.png" class="hover" > -->
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.8</p>
+            <h3>Elegant Wooden Bed</h3>
+            <p>2,200,000 MMK</p>
+            <a href="#bedroom">View Details</a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Modern Wardrobe.jpg" alt="Wardrobe">
+            <!-- <img src="images/.png" class="hover"> -->
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.6</p>
+            <h3>Modern Wardrobe</h3>
+            <p>2,500,000 MMK</p>
+            <a href="#bedroom">View Details</a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Makeup Vanity desk.jpg" alt="Makeup Vanity desk">
+            <!-- <img src="images/.png" class="hover"> -->
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.5</p>
+            <h3>Makeup Vanity desk</h3>
+            <p>900,000 MMK</p>
+            <a href="#bedroom">View Details</a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Bed Linen set.jpg" alt="Bed linen set" class="normal">
+            <!-- <img src="images/.png" class="hover"> -->
+            <!-- <img src="images/Botanical Wildflower Bedding Close-Up.png" class="hover" > -->
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.7</p>
+            <h3>Bed Linen set</h3>
+            <p>250,000 MMK</p>
+            <a href="#living-room">View Details</a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Wooden Side Table.jpg" alt="Wooden Side Table">
+            <!-- <img src="images/.png" class="hover"> -->
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.4</p>
+            <h3>Wooden Side Table</h3>
+            <p>350,000 MMK</p>
+            <a href="#living-room">View Details</a>
+        </div>
+    </section>
+
+
+    <!-- Dining Room -->
+    <section class="product-list" id="dining-room">
+
+        <h2>Dining Room Furniture</h2>
+
+        <div class="product-card">
+            <img src="images/Classic Dining Table & Chairs.jpg" alt="Dining Table & Chairs">
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.8</p>
+            <h3>Classic Dining Table & Chairs</h3>
+            <p>2,200,000 MMK</p>
+            <a href="#dining-room">View Details</a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Buffets & Sideboards.jpg" alt="Buffets & Sideboards">
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.5</p>
+            <h3>Buffets & Sideboards</h3>
+            <p>1,400,000 MMK</p>
+            <a href="#dining-room">View Details</a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Wooden Dining Cabinet.jpg" alt="Dining Cabinet">
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.6</p>
+            <h3>Wooden Dining Cabinet</h3>
+            <p>2,600,000 MMK</p>
+            <a href="#dining-room">View Details</a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Hutches.jpg" alt="Hutches">
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.5</p>
+            <h3>Hutches</h3>
+            <p>1,500,000 MMK</p>
+            <a href="#dining-room">View Details</a>
+        </div>
+
+    </section>
+
+
+    <!-- Office -->
+    <section class="product-list" id="office">
+
+        <h2>Office Furniture</h2>
+
+        <div class="product-card">
+            <img src="images/Professional Office Desk.jpg" alt="Office Desk">
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.7</p>
+            <h3>Professional Office Desk</h3>
+            <p>1,200,000 MMK</p>
+            <a href="#office">View Details</a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Comfort Office Chair.jpg" alt="Office Chair">
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.6</p>
+            <h3>Comfort Office Chair</h3>
+            <p>750,000 MMK</p>
+            <a href="#office">View Details</a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Office Storage Shelf.jpg" alt="Office Shelf">
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.4</p>
+            <h3>Office Storage Shelf</h3>
+            <p>850,000 MMK</p>
+            <a href="#office">View Details</a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Conference.jpg" alt="Conference(Meeting Table)">
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.5</p>
+            <h3>Conference - Meeting Table</h3>
+            <p>2,500,000 MMK</p>
+            <a href="#dining-room">View Details</a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Office Sofa.jpg" alt="Office Sofa">
+            <p class="product-status">Rate: <font color="gold">★★★★</font> 4.6</p>
+            <h3>Office Sofa</h3>
+            <p>1,300,000 MMK</p>
+            <a href="#dining-room">View Details</a>
+        </div>
+
+    </section>
+
+
+    <!-- Outdoor -->
+    <section class="product-list" id="outdoor">
+
+        <h2>Outdoor Furniture</h2>
+
+        <div class="product-card">
+            <img src="images/Chaise Longues.jpg" alt="Chaise Longues">
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.7</p>
+            <h3>Chaise Longue</h3>
+            <p>1,500,000 MMK</p>
+            <a href="#outdoor">View Details</a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Outdoor Sofa.jpg" alt="Outdoor Sofa">
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.5</p>
+            <h3>Outdoor Sofa</h3>
+            <p>2,000,000 MMK</p>
+            <a href="#outdoor">View Details</a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Garden Furniture Set.jpg" alt="Garden Furniture Set">
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.8</p>
+            <h3>Garden Furniture Set</h3>
+            <p>2,800,000 MMK</p>
+            <a href="#outdoor">View Details</a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/Outdoor Bar Cart.jpg" alt="Outdoor Bar Carts">
+            <p class="product-status">Rate: <font color="gold">★★★★★</font> 4.4</p>
+            <h3>Outdoor Bar Cart</h3>
+            <p>350,000 MMK</p>
+            <a href="#dining-room">View Details</a>
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Footer -->
+    <footer class="home-footer">
+
+        <div class="home-footer-about">
+            <h2>TERANOVA</h2>
+            <p>Elegance in Every Space.</p>
+            <p>
+                Bringing comfort, quality and beauty
+                into your everyday living.
+            </p>
+        </div>
+
+        <div class="home-footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="category.html">Category</a>
+            <a href="product detail.html">Product Detail</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="promotion.html">Promotion</a>
+            <a href="news & events.html">News & Events</a>
+            <a href="service & tip.html">Service & Tips</a>
+           
+        </div>
+
+        <div class="home-footer-contact">
+            <h3>Contact Information</h3>
+            <p>Yangon, Myanmar</p>
+            <p>Email: teranova@gmail.com</p>
+            <p>Phone: 09-991015777</p>
+            
+<div class="home-social">
+    <h3>Follow Us</h3>
+
+    <a href="https://www.facebook.com/" target="_blank">
+        <i class="fa-brands fa-facebook-f"></i>
+    </a>
+
+    <a href="https://www.tiktok.com/" target="_blank">
+        <i class="fa-brands fa-tiktok"></i>
+    </a>
+
+    <a href="https://www.instagram.com/" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="https://telegram.org/" target="_blank">
+        <i class="fa-brands fa-telegram"></i>
+    </a>
+
+    <a href="https://x.com/" target="_blank">
+        <i class="fa-brands fa-x-twitter"></i>
+    </a>
+</div>
+
+        </div>
+
+
+
+        <p class="home-copyright">
+            Copyright © 2026 TERANOVA. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- Back to Top -->
+    <a href="#home-top" class="home-back-top">↑</a>
+
+
 
 
 </body>

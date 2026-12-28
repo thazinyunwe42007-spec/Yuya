@@ -3,220 +3,364 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title></title>
-	<link rel="stylesheet" type="text/css" href="all.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    
+	<title>TERANOVA | Furniture & Living</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-	<header>
-		<a href="index.html" class="logo"><h2 class="logo">Dahlya's <span>Book Collection</span><i class="fa-brands fa-leanpub"></i></h2></a>
-		<div class="navbar">
-			<a href="index.html" class="active">Home</a>&ensp;|
-			<a href="category.html">Category</a>&ensp;|
-			<a href="author.html">Author</a>&ensp;|
-			<a href="about.html">About us</a>&ensp;|
-			<a href="contact.html">Contact</a>&ensp;|
-			<a href="FAQ.html">FAQ</a>
-		</div>
-	</header>
+<style>
+    .frame{
+        width: 400px;
+        height: 400px;
+        margin-left: 450px;
+        margin-top: 50px;
+        margin-bottom: 30px;
+    }
+    .location{
+        text-align: center;
+        background: #F5F0E6;
+        color: #34483D;
+        line-height: 1.8;
+        padding: 20px;
 
-<body>
-<section class="contact-introduction">
-    <h1>We'd Love to Hear From You!</h1>
-
-    <p>
-        Have a question about a book, an order or our services?
-        We are happy to hear from you.
-    </p>
-
-    <p>
-        Send us your questions, suggestions or feedback.
-        Your messages help us improve your shopping experience.
-    </p>
-</section>
+    }
 
 
 
-<div class="contact-page-links">
+</style>
+<body id="home-top">
+	<!-- Header -->
+<header class="home-header">
+	<div class="home-logo">
+		<h1>TERANOVA</h1>
+		<p>FURNITURE & LIVING</p>	
+	</div>
+		<div class="home-search">
+		<input type="text" name="search" placeholder="Find your perfect furniture.... ">
+		<button type="submit">Search</button>
+	</div>
+	<div class="home-tools">
+            <a href="login.html">Sign in</a>
+            <a href="cart.html">🛒 Cart</a>
+	</div>
+</header>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
     <a href="index.html">Home</a>
-    <span>›</span>
-    <span class="contact-current-page">Contact Us</span>
+    <a href="category.html">Category</a>
+    <a href="product detail.html">Product Detail</a>
+    <a href="promotion.html">promotion</a>
+    <a href="news & events.html">News & Events</a>
+    <a href="about.html">About us</a>
+    <a href="contact.html">Contact us</a>
+    <a href="service & tip.html">Service & Tips</a>
+</nav>
+
+
+
+    <!-- Contact Heading -->
+    <section class="contact-heading">
+        <h1>Contact Us</h1>
+        <p>We would love to hear from you. Get in touch with TERANOVA.</p>
+    </section>
+
+    <!-- Contact Main Section -->
+    <section class="contact-main">
+
+        <!-- Contact Information -->
+        <div class="contact-information">
+            <h2>Get In Touch</h2>
+
+            <p>
+                Have questions about our furniture or services?
+                Contact us using the information below.
+            </p>
+
+            <div class="contact-detail">
+                <h3>Our Location</h3>
+                <p>Sein Gay Har, North Okkalapa, Yangon, Myanmar</p>
+            </div>
+
+            <div class="contact-detail">
+                <h3>Email Address</h3>
+                <p>teranova@gmail.com</p>
+            </div>
+
+            <div class="contact-detail">
+                <h3>Phone Number</h3>
+                <p>09-991015777</p>
+            </div>
+
+            <div class="contact-detail">
+                <h3>Business Hours</h3>
+                <p>Monday - Friday: 9:00 AM - 8:00 PM</p>
+                <p>Saturday - Sunday: 10:00 AM - 6:00 PM</p>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-area">
+            <h2>Send Us a Message</h2>
+
+            <form class="contact-form">
+
+                <label for="contact-name">Your Name</label>
+                <input type="text" id="contact-name"
+                    placeholder="Enter your name" required>
+
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email"
+                    placeholder="Enter your email" required>
+
+               <!--  <label for="contact-subject">Subject</label>
+                <input type="text" id="contact-subject"
+                    placeholder="Enter the subject"> -->
+
+                <label for="contact-message">Your Message</label>
+                <textarea id="contact-message"
+                    placeholder="Write your message here"
+                    rows="5" required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </div>
+
+    </section>
+
+    <!-- Contact Note -->
+    <section class="contact-note">
+        <h2>We Are Here to Help</h2>
+        <p>
+            Whether you need product information, furniture advice
+            or service support, our team is ready to assist you.
+        </p>
+    </section>
+<br><br>
+<br>
+<br>
+
+
+<div class="location">
+    <h2>Meet Our Showroom Location</h2>
+    <p>Visit us at our store and experience our products firsthand.</p>
 </div>
 
-<div class="contact-main">
+<iframe class=frame src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1908.6269403691824!2d96.16460049840828!3d16.9127643641412!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c193e265d2a897%3A0x38fd70706feab81b!2sSein%20Gayhar%20(North%20Okkalapa)!5e0!3m2!1sen!2sae!4v1797326793725!5m2!1sen!2sae" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
-    <!-- CONTACT INFORMATION -->
 
-    <h2 class="contact-heading">✧ Our Contact Information ✧</h2>
+<br><br>
 
-    <div class="contact-info">
 
-        <div class="contact-row">
-            <b>Shop Name</b>
-            <span>Dahlya's Book Collection</span>
+
+
+    <!-- FAQ Heading -->
+    <section class="faq-heading">
+        <h1>Frequently Asked Questions</h1>
+        <p>Find answers to common questions about TERANOVA.</p>
+    </section>
+
+ <!--      FAQ Introduction 
+    <section class="faq-intro">
+        <h2>How Can We Help You?</h2>
+        <p>
+            We understand that you may have questions before purchasing
+            furniture. Here are some common questions and helpful answers
+            to make your shopping experience easier.
+        </p>
+    </section> --> 
+
+    <!-- General Questions -->
+    <section class="faq-section">
+        <h2>General Questions</h2>
+
+        <div class="faq-item">
+            <h3>1. What is TERANOVA?</h3>
+            <p>
+                TERANOVA is a furniture and living brand that offers
+                furniture and services for comfortable and beautiful homes.
+            </p>
         </div>
 
-        <div class="contact-row">
-            <b>Email</b>
-            <span>
-                <a href="mailto:dahlyasbookcollection@gmail.com">
-                    dahlyasbookcollection@gmail.com
-                </a>
-            </span>
+        <div class="faq-item">
+            <h3>2. What types of furniture do you offer?</h3>
+            <p>
+                We offer living room, bedroom, dining room, office
+                and outdoor furniture.
+            </p>
         </div>
 
-        <div class="contact-row">
-            <b>Phone</b>
-            <span>09-793572468</span>
+        <div class="faq-item">
+            <h3>3. How can I view your products?</h3>
+            <p>
+                You can visit our Product page to explore different
+                furniture categories and product details.
+            </p>
+        </div>
+    </section>
+
+    <!-- Orders and Payment -->
+    <section class="faq-section faq-alternate">
+        <h2>Orders & Payment</h2>
+
+        <div class="faq-item">
+            <h3>4. How can I place an order?</h3>
+            <p>
+                You can sign up an account and place your order. (OR) 
+                You can contact our team through the Contact page 
+                to ask about product availability and ordering.
+            </p>
         </div>
 
-        <div class="contact-row">
-            <b>Address</b>
-            <span>Yangon, Myanmar</span>
+        <div class="faq-item">
+            <h3>5. What payment methods are available?</h3>
+            <p>
+                Please contact our team for information about
+                the currently available payment methods.
+            </p>
         </div>
 
-    </div>
+        <div class="faq-item">
+            <h3>6. Can I ask for product details before ordering?</h3>
+            <p>
+                Yes. You can contact us to ask about product sizes,
+                materials, colours and other details.
+            </p>
+        </div>
+    </section>
 
+    <!-- Delivery and Services -->
+    <section class="faq-section">
+        <h2>Delivery & Services</h2>
 
-    <!-- OPENING HOURS -->
-
-    <h2 class="contact-heading">✧ Opening Hours ✧</h2>
-
-    <div class="contact-hours">
-
-        <div class="contact-hour-row">
-            <b>Monday - Friday</b>
-            <span>9:00 AM - 8:00 PM</span>
+        <div class="faq-item">
+            <h3>7. Do you provide home delivery?</h3>
+            <p>
+                Please contact our team to check delivery availability
+                and arrangements for your location.
+            </p>
         </div>
 
-        <div class="contact-hour-row">
-            <b>Saturday - Sunday</b>
-            <span>10:00 AM - 6:00 PM</span>
+        <div class="faq-item">
+            <h3>8. Do you provide furniture installation?</h3>
+            <p>
+                Installation support may be available for selected
+                furniture products. Contact us for more information.
+            </p>
         </div>
 
-    </div>
+        <div class="faq-item">
+            <h3>9. Can I request custom-made furniture?</h3>
+            <p>
+                Yes. You can contact our team to discuss your
+                preferred furniture design and requirements.
+            </p>
+        </div>
+    </section>
+
+    <!-- Returns and Support -->
+    <section class="faq-section faq-alternate">
+        <h2>Returns & Support</h2>
+
+        <div class="faq-item">
+            <h3>10. Can I return or exchange a product?</h3>
+            <p>
+                Please contact our team to learn about the applicable
+                return and exchange conditions.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>11. How can I get customer support?</h3>
+            <p>
+                You can reach us through our phone number or email
+                address listed on the Contact page.
+            </p>
+        </div>
+    </section>
 
 
-    <!-- CONTACT FORM -->
-
-    <div class="contact-form-container">
-
-        <h2 class="contact-form-heading">Send Us a Message for Order</h2>
-      
-
-        <form class="contact-form">
-
-            <div class="contact-input-group">
-                <label>Full Name:</label>
-                <input type="text" name="fullname"
-                placeholder="Enter your name">
-            </div>
-
-            <div class="contact-input-group">
-                <label>Email Address:</label>
-                <input type="email" name="email"
-                placeholder="Enter your email">
-            </div>
-
-            <div class="contact-input-group">
-                <label>Inquiry:</label>
-                <input type="text" name="subject"
-                placeholder="Enter your inquiry">
-            </div>
-
-            <div class="contact-input-group">
-                <label>Number of Books:</label>
-
-                <select name="quantity">
-                    <option>0</option>
-                    <option>1</option>
-                    <option>2</option>
-                    <option>3</option>
-                    <option>4</option>
-                    <option>5</option>
-                </select>
-            </div>
-
-            <div class="contact-input-group">
-                <label>Your Message:</label>
-                <textarea name="message" rows="5"
-                placeholder="Write your message here..."></textarea>
-            </div>
-
-            <div class="contact-buttons">
-                <input type="submit" value="Send Message">
-                <input type="reset" value="Clear">
-            </div>
-
-        </form>
-
-    </div>
 
 
-    <!-- CUSTOMER SUPPORT -->
 
-    <div class="support-main">
 
-        <h2>✦ CUSTOMER SUPPORT ✦</h2>
 
-        <p class="support-intro">
-            Your satisfaction matters to us.<br>
-            Contact our support team whenever you need assistance.
+
+
+
+
+
+    <!-- Footer -->
+    <footer class="home-footer">
+
+        <div class="home-footer-about">
+            <h2>TERANOVA</h2>
+            <p>Elegance in Every Space.</p>
+            <p>
+                Bringing comfort, quality and beauty
+                into your everyday living.
+            </p>
+        </div>
+
+        <div class="home-footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="category.html">Category</a>
+            <a href="product detail.html">Product Detail</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="promotion.html">Promotion</a>
+            <a href="news & events.html">News & Events</a>
+            <a href="service & tip.html">Service & Tips</a>
+           
+        </div>
+
+        <div class="home-footer-contact">
+            <h3>Contact Information</h3>
+            <p>Address: Sein Gay Har, North Okkalapa, Yangon, Myanmar</p>
+            <p>Email: teranova@gmail.com</p>
+            <p>Phone: 09-991015777</p>
+            
+<div class="home-social">
+    <h3>Follow Us</h3>
+
+    <a href="https://www.facebook.com/" target="_blank">
+        <i class="fa-brands fa-facebook-f"></i>
+    </a>
+
+    <a href="https://www.tiktok.com/" target="_blank">
+        <i class="fa-brands fa-tiktok"></i>
+    </a>
+
+    <a href="https://www.instagram.com/" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="https://telegram.org/" target="_blank">
+        <i class="fa-brands fa-telegram"></i>
+    </a>
+
+    <a href="https://x.com/" target="_blank">
+        <i class="fa-brands fa-x-twitter"></i>
+    </a>
+</div>
+
+        </div>
+
+
+
+        <p class="home-copyright">
+            Copyright © 2026 TERANOVA. All Rights Reserved.
         </p>
 
-        <h3 class="support-heading">How Can We Assist You?</h3>
+    </footer>
 
-        <div class="support-container">
 
-            <div class="support-card">
-                <h3>Order Assistance</h3>
-                <p>Get help with placing or checking your orders.</p>
-            </div>
+    <!-- Back to Top -->
+    <a href="#home-top" class="home-back-top">↑</a>
 
-            <div class="support-card">
-                <h3>Payment Information</h3>
-                <p>Learn about our accepted payment methods.</p>
-            </div>
 
-            <div class="support-card">
-                <h3>Delivery Information</h3>
-                <p>Ask about delivery fees and estimated delivery times.</p>
-            </div>
 
-            <div class="support-card">
-                <h3>Returns & Refunds</h3>
-                <p>Get information about our return and refund policies.</p>
-            </div>
-
-        </div>
-
-    </div>
-
-</div>
-<!-- Footer -->
-<footer>
-    <div class="footerContainer">
-        <div class="socialIcons">
-            <a href="#"><i class="fa-brands fa-facebook"></i></a>
-            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
-            <a href="#"><i class="fa-brands fa-telegram"></i></a>
-            <a href="#"><i class="fa-brands fa-viber"></i></a>
-        </div>
-    </div>
-    <div class="footerNav">
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="category.html">Catrgory</a></li>
-            <li><a href="author.html">Author</a></li>
-            <li><a href="about.html">About us</a></li>
-            <li><a href="contact.html">Contact us</a></li>
-            <li><a href="FAQ.html">FAQ</a></li>
-        </ul>
-    </div><br>
-    <div class="footerBottom">
-        <p>Copyright &copy;2026; Designed by <span class="designer">Dahlya's <span class="designer-sub">BookCollection</span><i class="fa-brands fa-leanpub"></i></p>
-    </div>
-</footer>
 
 </body>
 </html>
